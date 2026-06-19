@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏体育 · 信息参考页</title>
+    <style>
+        /* 米白背景 · 文章排版 · 叙事风格 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Georgia", "Noto Serif SC", "Source Han Serif CN", serif;
+            background: #faf8f5;
+            color: #2e2c29;
+            line-height: 1.8;
+            padding: 2rem 1.5rem;
+        }
+
+        .page-wrap {
+            max-width: 780px;
+            margin: 0 auto;
+            background: #fffcf9;
+            padding: 2.5rem 2.2rem;
+            border-radius: 2px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+        }
+
+        /* 开场短句 */
+        .opening {
+            font-size: 1.1rem;
+            letter-spacing: 0.03em;
+            color: #5c554b;
+            border-left: 3px solid #c3b7a6;
+            padding-left: 1.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .opening em {
+            font-style: italic;
+            color: #8b7b67;
+        }
+
+        h2 {
+            font-size: 1.45rem;
+            font-weight: 500;
+            margin: 2.2rem 0 0.8rem 0;
+            letter-spacing: 0.02em;
+            color: #3f3a33;
+            border-bottom: 1px solid #e5ddd0;
+            padding-bottom: 0.4rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+            word-break: break-word;
+        }
+
+        /* 承接段落中的亮点引用 */
+        .pull-quote {
+            background: #f3efe9;
+            padding: 1.2rem 1.8rem;
+            margin: 1.8rem 0;
+            border-radius: 0 12px 12px 0;
+            border-left: 5px solid #b3a085;
+            font-size: 1rem;
+            color: #3b352e;
+            font-style: normal;
+            box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.02);
+        }
+
+        .pull-quote i {
+            color: #7b6e5b;
+        }
+
+        /* 特点列表——温和的卡片式排列 */
+        .feature-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin: 1.8rem 0 2rem 0;
+        }
+
+        .feature-item {
+            flex: 1 1 180px;
+            background: #fcf9f5;
+            padding: 1rem 1.1rem;
+            border: 1px solid #e7dfd3;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+
+        .feature-item:hover {
+            background: #f5efe6;
+        }
+
+        .feature-item .label {
+            display: block;
+            font-weight: 600;
+            font-size: 1rem;
+            letter-spacing: 0.02em;
+            color: #5a5043;
+            margin-bottom: 0.25rem;
+        }
+
+        .feature-item p {
+            margin-bottom: 0;
+            font-size: 0.95rem;
+            color: #4d4640;
+        }
+
+        /* 提示框 / 信息块 */
+        .info-note {
+            background: #ede8df;
+            padding: 1rem 1.5rem;
+            border-radius: 16px 4px 16px 4px;
+            margin: 2rem 0 1.5rem 0;
+            font-size: 0.95rem;
+            color: #2e2a25;
+            border: 1px solid #d9cfc0;
+        }
+
+        .info-note strong {
+            color: #5c4f3c;
+        }
+
+        .info-note a {
+            color: #6f5e48;
+            text-decoration: underline wavy #b7a48b 1px;
+            text-underline-offset: 4px;
+        }
+
+        .info-note a:hover {
+            background: #e1d6c7;
+            text-decoration: none;
+        }
+
+        /* FAQ 摘要风格 */
+        .faq-tidbit {
+            margin: 1.8rem 0 1rem 0;
+            padding: 0.4rem 0 0.4rem 1.2rem;
+            border-left: 2px dotted #b9ab98;
+        }
+
+        .faq-tidbit summary {
+            font-weight: 500;
+            cursor: default;
+            color: #4e453c;
+            margin-bottom: 0.3rem;
+        }
+
+        .faq-tidbit p {
+            margin: 0.2rem 0 0.4rem 0;
+            font-size: 0.95rem;
+        }
+
+        /* 温和结尾 */
+        .gentle-footer {
+            margin-top: 3rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid #e7ddcf;
+            font-size: 0.95rem;
+            color: #6a6258;
+            text-align: center;
+            letter-spacing: 0.02em;
+        }
+
+        .gentle-footer a {
+            color: #6f5e48;
+            text-decoration: none;
+            border-bottom: 1px solid #cfc2b1;
+        }
+
+        .gentle-footer a:hover {
+            border-bottom: 2px solid #9a8a74;
+        }
+
+        /* 响应式细节 */
+        @media (max-width: 540px) {
+            body {
+                padding: 1rem 0.8rem;
+            }
+            .page-wrap {
+                padding: 1.8rem 1.2rem;
+            }
+            .feature-grid {
+                flex-direction: column;
+            }
+            .feature-item {
+                flex: 1 1 auto;
+            }
+            .opening {
+                font-size: 1rem;
+            }
+            h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <!-- 开场短句：带一点日常感 -->
+    <div class="opening">
+        <em>有时候，只是想安静地对照一下信息，随手翻翻，心里就有数了。</em>
+    </div>
+
+    <!-- 承接段落：从日常查询、对照和延伸阅读角度展开 -->
+    <p>打开浏览器，输入一个熟悉的名字，看看界面有没有变化、功能是否还顺手——这大概是我们这代人和网络打交道的方式。前阵子整理书签，又点进了<a href="https://cnwebs-igamesports.com">爱游戏体育</a>，页面还是那种干净的白，但内容区明显更宽了，赛事列表也做了卡片化处理。因为平时习惯了用移动端看比分，这次特意在桌面端对照了一下，发现赛程时间轴做了分层折叠，比之前更省滚动。</p>
+
+    <!-- 引用块/提示框风格插入过渡 -->
+    <div class="pull-quote">
+        <i>“延伸阅读”的意思，就是不赶时间，把同一个话题下的不同页面都点开看看，心里有个谱。</i>
+    </div>
+
+    <p>延伸阅读这件事，放在体育信息聚合上尤其有意思。同一个联赛，不同模块的侧重点常常不一样——有的聚焦实时数据，有的偏好历史交锋，还有的会单独列出球员近五场状态。我习惯把<a href="https://cnwebs-igamesports.com">爱游戏体育</a>当作一个锚点，先看它的整体框架，再去其他平台对比细节，这样不容易被单一视角带偏。</p>
+
+    <!-- 特点列表：三个具体、克制的特征 -->
+    <h2>日常使用中留意到的几个特点</h2>
+    <div class="feature-grid">
+        <div class="feature-item">
+            <span class="label">赛程归类</span>
+            <p>按联赛、日期、关注度三个维度排列，找某一场次基本不用翻第二页。</p>
+        </div>
+        <div class="feature-item">
+            <span class="label">数据对照栏</span>
+            <p>同一场比赛，旁边直接列出近期交锋记录和积分变化，省去切换标签页。</p>
+        </div>
+        <div class="feature-item">
+            <span class="label">页面说明文字</span>
+            <p>每个功能块顶部有一行简短提示，适合刚接触这类平台的人快速理解。</p>
+        </div>
+    </div>
+
+    <!-- 场景描述：把特点放进具体生活场景 -->
+    <p>上周六晚上想查一下某支球队的客场表现，第一反应就是打开<a href="https://cnwebs-igamesports.com">爱游戏体育</a>，找到对应的联赛页。对照栏里直接显示了近五场客场进球数，旁边还有一句“最近三个客场均有失球”——这种小总结虽然简单，但刚好是我需要的。然后又顺着页脚的延伸链接看了另一平台的文章，一来一回，对那支球队的状态就有了更立体的印象。</p>
+
+    <!-- 提示框：关于参照阅读的一点建议 -->
+    <div class="info-note">
+        <strong>一点点提示：</strong> 如果只是想快速了解赛事框架，把<a href="https://cnwebs-igamesports.com">爱游戏体育</a>当作起点挺合适的。它的信息层级比较规整，每个模块之间留白充足，不容易看花眼。等熟悉了整体结构，再结合其他来源做深度对比，效率会高不少。
+    </div>
+
+    <!-- FAQ 摘要风格：用两个简单的问答带出另一种阅读视角 -->
+    <div class="faq-tidbit">
+        <summary>❓ 为什么需要“对照阅读”而不是只看一家？</summary>
+        <p>不同平台的数据更新时间、统计口径、展示逻辑都有细微差别。只看一家容易把某个平台的呈现方式当作“标准答案”，而对照两到三个来源，更容易发现信息之间的缝隙，也能更快找到自己想要的那个细节。比如某个进球时间，A 平台写 72′，B 平台写 71′45″，这时候就需要你自己判断取舍了。</p>
+    </div>
+
+    <div class="faq-tidbit">
+        <summary>📎 延伸阅读时一般会注意什么？</summary>
+        <p>先看页面有没有标注数据来源或更新日期；然后注意功能区域是否有关联推荐——比如赛程页下面附带的历史交锋或同轮比分，这些往往能帮你省一次搜索。最后，也是最重要的：别一次打开太多标签页，两三个足够，看完一个再开下一个，思路不容易断。</p>
+    </div>
+
+    <!-- 温和结尾 -->
+    <div class="gentle-footer">
+        — 把这些零碎的使用感受记下来，算是自己的一份参考笔记。<br>
+        下次再需要查什么，顺手打开 <a href="https://cnwebs-igamesports.com">爱游戏体育</a>，从熟悉的地方开始延伸。
+    </div>
+
+</div>
+</body>
+</html>
